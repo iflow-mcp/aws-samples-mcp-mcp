@@ -1,0 +1,25 @@
+[project]
+name = "iflow-mcp_aws-samples-mcp-mcp"
+version = "0.1.0"
+description = "MCP server for controlling Minecraft using the Model Context Protocol"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "black>=25.1.0",
+    "mcp[cli]>=1.8.0",
+    "mcpi>=1.2.1",
+]
+
+[project.scripts]
+minecraft = "minecraft:main"
+
+[tool.setuptools]
+py-modules = ["minecraft"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+"*" = ["tools/*"]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
